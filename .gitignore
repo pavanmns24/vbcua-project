@@ -1,0 +1,13 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+local_results.jsonl
+*.tmp
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+.env
+.env.example
